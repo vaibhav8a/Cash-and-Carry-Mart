@@ -1,0 +1,4990 @@
+/* App.css */
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no
+
+  /* Enhanced Navigation Bar */
+  .navbar {
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    backdrop-filter: blur(10px);
+  }
+
+  .navbar-brand {
+    font-weight: 800;
+    font-size: 1.6rem;
+    transition: all 0.3s ease;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+  }
+
+  .navbar-brand:hover {
+    transform: scale(1.08);
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.3);
+  }
+
+  .nav-link {
+    position: relative;
+    font-weight: 500;
+    padding: 0.5rem 1rem !important;
+  }
+
+  .nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 5px;
+    left: 50%;
+    width: 0;
+    height: 3px;
+    background: white;
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+    border-radius: 2px;
+  }
+
+  .nav-link:hover::after {
+    width: 70%;
+  }
+
+  /* Shining Logo Effect */
+  .navbar-brand::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(45deg,
+      transparent,
+      transparent 40%,
+      rgba(255, 255, 255, 0.8) 50%,
+      transparent 60%,
+      transparent);
+    animation: shine 3s infinite;
+    pointer-events: none;
+  }
+
+  @keyframes shine {
+    0% {
+      transform: translateX(-100%) translateY(-100%) rotate(45deg);
+    }
+
+    100% {
+      transform: translateX(100%) translateY(100%) rotate(45deg);
+    }
+  }
+
+  .navbar-brand:hover {
+    transform: scale(1.1);
+    text-shadow: 0 0 20px rgba(255, 255, 255, 0.8),
+    0 0 30px rgba(255, 255, 255, 0.6),
+    3px 3px 6px rgba(0, 0, 0, 0.3);
+    animation: glow 1.5s infinite alternate;
+  }
+
+  @keyframes glow {
+    0% {
+      filter: brightness(1);
+    }
+
+    100% {
+      filter: brightness(1.3);
+    }
+  }
+
+  /* Logo Icon Animation */
+  .navbar-brand i {
+    display: inline-block;
+    transition: all 0.3s ease;
+    animation: float 3s ease-in-out infinite;
+  }
+
+  @keyframes float {
+    0%, 100% {
+      transform: translateY(0px);
+    }
+
+    50% {
+      transform: translateY(-5px);
+    }
+  }
+
+  .navbar-brand:hover i {
+    transform: rotate(360deg) scale(1.2);
+    color: #ffe259;
+    filter: drop-shadow(0 0 10px rgba(255, 226, 89, 0.8));
+  }
+
+  /* Sparkling Effect */
+  .navbar-brand::after {
+    content: '✨';
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    font-size: 1.2rem;
+    opacity: 0;
+    animation: sparkle 2s infinite;
+  }
+
+  @keyframes sparkle {
+    0%, 100% {
+      opacity: 0;
+      transform: scale(0.5) rotate(0deg);
+    }
+
+    50% {
+      opacity: 1;
+      transform: scale(1.2) rotate(180deg);
+    }
+  }
+
+  App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  padding: 20px;
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.main-content {
+  flex: 1;
+}
+
+/* Enhanced UI Styles for Cash & Carry Mart */
+
+/* Global Smooth Animations */
+* {
+  transition: all 0.3s ease;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.App {
+  text-align: center;
+}
+
+/* Enhanced Product Cards with Hover Effects */
+.product-card {
+  transition: all 0.3s ease;
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  background: white;
+}
+
+.product-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 12px 24px rgba(102, 126, 234, 0.2);
+}
+
+.product-card img {
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover img {
+  transform: scale(1.1);
+}
+
+.product-card .card-body {
+  padding: 1.5rem;
+}
+
+/* Category Cards with Gradient Background */
+.category-card {
+  transition: all 0.3s ease;
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.category-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+}
+
+.category-card .card-body {
+  position: relative;
+  z-index: 1;
+}
+
+/* Enhanced Buttons with Gradients */
+.btn {
+  border-radius: 25px;
+  padding: 0.6rem 1.8rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  border: none;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.3);
+  transform: translate(-50%, -50%);
+  transition: width 0.6s, height 0.6s;
+}
+
+.btn:hover::before {
+  width: 300px;
+  height: 300px;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(102, 126, 234, 0.5);
+}
+
+.btn-success {
+  background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+  box-shadow: 0 4px 15px rgba(17, 153, 142, 0.3);
+}
+
+.btn-success:hover {
+  background: linear-gradient(135deg, #38ef7d 0%, #11998e 100%);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(17, 153, 142, 0.5);
+}
+
+.btn-outline-primary {
+  border: 2px solid #667eea;
+  color: #667eea;
+  background: transparent;
+}
+
+.btn-outline-primary:hover {
+  background: #667eea;
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3);
+}
+
+/* Modern Pagination */
+.pagination {
+  gap: 10px;
+}
+
+.page-link {
+  border: none;
+  background: none;
+  color: #667eea;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.page-item.active .page-link {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+  transform: scale(1.1);
+}
+
+.page-link:hover {
+  background: linear-gradient(135deg, #f0f0f0 0%, #e0e0e0 100%);
+  transform: scale(1.15);
+  color: #667eea;
+}
+
+/* Enhanced Navigation Bar with SHINING LOGO */
+.navbar {
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+  backdrop-filter: blur(10px);
+}
+
+.navbar-brand {
+  font-weight: 800 !important;
+  font-size: 1.6rem !important;
+  transition: all 0.3s ease !important;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+  position: relative;
+  display: inline-flex !important;
+  align-items: center;
+  cursor: pointer;
+  overflow: visible !important;
+}
+
+/* Continuous Shining Sweep Effect */
+.navbar-brand::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(45deg,
+    transparent 30%,
+    rgba(255, 255, 255, 0.1) 40%,
+    rgba(255, 255, 255, 0.9) 50%,
+    rgba(255, 255, 255, 0.1) 60%,
+    transparent 70%);
+  animation: shine 3s infinite;
+  pointer-events: none;
+  z-index: 1;
+}
+
+@keyframes shine {
+  0% {
+    transform: translateX(-100%) translateY(-100%) rotate(30deg);
+  }
+
+  100% {
+    transform: translateX(100%) translateY(100%) rotate(30deg);
+  }
+}
+
+/* Glow Effect on Hover */
+.navbar-brand:hover {
+  transform: scale(1.1) !important;
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.9),
+  0 0 30px rgba(255, 255, 255, 0.7),
+  0 0 40px rgba(255, 226, 89, 0.5),
+  3px 3px 8px rgba(0, 0, 0, 0.4) !important;
+  animation: glow 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+  0% {
+    filter: brightness(1) drop-shadow(0 0 5px rgba(255, 255, 255, 0.5));
+  }
+
+  100% {
+    filter: brightness(1.4) drop-shadow(0 0 20px rgba(255, 255, 255, 0.8));
+  }
+}
+
+/* Logo Icon Floating and Spinning */
+.navbar-brand i {
+  display: inline-block;
+  transition: all 0.5s ease;
+  animation: float 3s ease-in-out infinite;
+  position: relative;
+  z-index: 2;
+  margin-right: 0.5rem;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.navbar-brand:hover i {
+  transform: rotate(360deg) scale(1.3);
+  color: #ffe259;
+  filter: drop-shadow(0 0 15px rgba(255, 226, 89, 1)) drop-shadow(0 0 25px rgba(255, 226, 89, 0.6));
+  animation: spin-glow 1s ease-in-out;
+}
+
+@keyframes spin-glow {
+  0% {
+    transform: rotate(0deg) scale(1);
+  }
+
+  50% {
+    transform: rotate(180deg) scale(1.4);
+  }
+
+  100% {
+    transform: rotate(360deg) scale(1.3);
+  }
+}
+
+/* Sparkling Stars Effect */
+.navbar-brand::after {
+  content: '✨';
+  position: absolute;
+  top: -12px;
+  right: -15px;
+  font-size: 1.3rem;
+  opacity: 0;
+  animation: sparkle 2.5s infinite;
+  z-index: 3;
+}
+
+@keyframes sparkle {
+  0%, 100% {
+    opacity: 0;
+    transform: scale(0.3) rotate(0deg);
+  }
+
+  25% {
+    opacity: 1;
+    transform: scale(1.3) rotate(90deg);
+  }
+
+  50% {
+    opacity: 0.7;
+    transform: scale(1) rotate(180deg);
+  }
+
+  75% {
+    opacity: 1;
+    transform: scale(1.2) rotate(270deg);
+  }
+}
+
+/* Additional sparkle on hover */
+.navbar-brand:hover::after {
+  animation: sparkle-fast 0.8s infinite;
+}
+
+@keyframes sparkle-fast {
+  0%, 100% {
+    opacity: 0;
+    transform: scale(0.5) rotate(0deg);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.5) rotate(180deg);
+  }
+}
+
+/* Logo Animation on Page Load */
+@keyframes logoFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.App-logo {
+  animation: App-logo-spin infinite 20s linear, logoFadeIn 1s ease-out forwards;
+}
+}
+
+.App-header {
+  background-color: #282c34;
+  padding: 20px;
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.main-content {
+  flex: 1;
+}
+
+/* Enhanced UI Styles for Cash & Carry Mart */
+
+/* Global Smooth Animations */
+* {
+  transition: all 0.3s ease;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.App {
+  text-align: center;
+}
+
+/* Enhanced Product Cards with Hover Effects */
+.product-card {
+  transition: all 0.3s ease;
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  background: white;
+}
+
+.product-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 12px 24px rgba(102, 126, 234, 0.2);
+}
+
+.product-card img {
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover img {
+  transform: scale(1.1);
+}
+
+.product-card .card-body {
+  padding: 1.5rem;
+}
+
+/* Category Cards with Gradient Background */
+.category-card {
+  transition: all 0.3s ease;
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.category-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+}
+
+.category-card .card-body {
+  position: relative;
+  z-index: 1;
+}
+
+/* Enhanced Buttons with Gradients */
+.btn {
+  border-radius: 25px;
+  padding: 0.6rem 1.8rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  border: none;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.3);
+  transform: translate(-50%, -50%);
+  transition: width 0.6s, height 0.6s;
+}
+
+.btn:hover::before {
+  width: 300px;
+  height: 300px;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(102, 126, 234, 0.5);
+}
+
+.btn-success {
+  background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+  box-shadow: 0 4px 15px rgba(17, 153, 142, 0.3);
+}
+
+.btn-success:hover {
+  background: linear-gradient(135deg, #38ef7d 0%, #11998e 100%);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(17, 153, 142, 0.5);
+}
+
+.btn-outline-primary {
+  border: 2px solid #667eea;
+  color: #667eea;
+  background: transparent;
+}
+
+.btn-outline-primary:hover {
+  background: #667eea;
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3);
+}
+
+/* Modern Pagination */
+.pagination {
+  gap: 10px;
+}
+
+.page-link {
+  border: none;
+  background: none;
+  color: #667eea;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.page-item.active .page-link {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+  transform: scale(1.1);
+}
+
+.page-link:hover {
+  background: linear-gradient(135deg, #f0f0f0 0%, #e0e0e0 100%);
+  transform: scale(1.15);
+  color: #667eea;
+}
+
+/* Enhanced Navigation Bar with SHINING LOGO */
+.navbar {
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+  backdrop-filter: blur(10px);
+}
+
+.navbar-brand {
+  font-weight: 800 !important;
+  font-size: 1.6rem !important;
+  transition: all 0.3s ease !important;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+  position: relative;
+  display: inline-flex !important;
+  align-items: center;
+  cursor: pointer;
+  overflow: visible !important;
+}
+
+/* Continuous Shining Sweep Effect */
+.navbar-brand::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(45deg,
+    transparent 30%,
+    rgba(255, 255, 255, 0.1) 40%,
+    rgba(255, 255, 255, 0.9) 50%,
+    rgba(255, 255, 255, 0.1) 60%,
+    transparent 70%);
+  animation: shine 3s infinite;
+  pointer-events: none;
+  z-index: 1;
+}
+
+@keyframes shine {
+  0% {
+    transform: translateX(-100%) translateY(-100%) rotate(30deg);
+  }
+
+  100% {
+    transform: translateX(100%) translateY(100%) rotate(30deg);
+  }
+}
+
+/* Glow Effect on Hover */
+.navbar-brand:hover {
+  transform: scale(1.1) !important;
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.9),
+  0 0 30px rgba(255, 255, 255, 0.7),
+  0 0 40px rgba(255, 226, 89, 0.5),
+  3px 3px 8px rgba(0, 0, 0, 0.4) !important;
+  animation: glow 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+  0% {
+    filter: brightness(1) drop-shadow(0 0 5px rgba(255, 255, 255, 0.5));
+  }
+
+  100% {
+    filter: brightness(1.4) drop-shadow(0 0 20px rgba(255, 255, 255, 0.8));
+  }
+}
+
+/* Logo Icon Floating and Spinning */
+.navbar-brand i {
+  display: inline-block;
+  transition: all 0.5s ease;
+  animation: float 3s ease-in-out infinite;
+  position: relative;
+  z-index: 2;
+  margin-right: 0.5rem;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.navbar-brand:hover i {
+  transform: rotate(360deg) scale(1.3);
+  color: #ffe259;
+  filter: drop-shadow(0 0 15px rgba(255, 226, 89, 1)) drop-shadow(0 0 25px rgba(255, 226, 89, 0.6));
+  animation: spin-glow 1s ease-in-out;
+}
+
+@keyframes spin-glow {
+  0% {
+    transform: rotate(0deg) scale(1);
+  }
+
+  50% {
+    transform: rotate(180deg) scale(1.4);
+  }
+
+  100% {
+    transform: rotate(360deg) scale(1.3);
+  }
+}
+
+/* Sparkling Stars Effect */
+.navbar-brand::after {
+  content: '✨';
+  position: absolute;
+  top: -12px;
+  right: -15px;
+  font-size: 1.3rem;
+  opacity: 0;
+  animation: sparkle 2.5s infinite;
+  z-index: 3;
+}
+
+@keyframes sparkle {
+  0%, 100% {
+    opacity: 0;
+    transform: scale(0.3) rotate(0deg);
+  }
+
+  25% {
+    opacity: 1;
+    transform: scale(1.3) rotate(90deg);
+  }
+
+  50% {
+    opacity: 0.7;
+    transform: scale(1) rotate(180deg);
+  }
+
+  75% {
+    opacity: 1;
+    transform: scale(1.2) rotate(270deg);
+  }
+}
+
+/* Additional sparkle on hover */
+.navbar-brand:hover::after {
+  animation: sparkle-fast 0.8s infinite;
+}
+
+@keyframes sparkle-fast {
+  0%, 100% {
+    opacity: 0;
+    transform: scale(0.5) rotate(0deg);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.5) rotate(180deg);
+  }
+}
+
+/* Logo Animation on Page Load */
+@keyframes logoFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.App-logo {
+  animation: App-logo-spin infinite 20s linear, logoFadeIn 1s ease-out forwards;
+}
+}
+
+.App-header {
+  background-color: #282c34;
+  padding: 20px;
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.main-content {
+  flex: 1;
+}
+
+/* Enhanced UI Styles for Cash & Carry Mart */
+
+/* Global Smooth Animations */
+* {
+  transition: all 0.3s ease;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.App {
+  text-align: center;
+}
+
+/* Enhanced Product Cards with Hover Effects */
+.product-card {
+  transition: all 0.3s ease;
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  background: white;
+}
+
+.product-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 12px 24px rgba(102, 126, 234, 0.2);
+}
+
+.product-card img {
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover img {
+  transform: scale(1.1);
+}
+
+.product-card .card-body {
+  padding: 1.5rem;
+}
+
+/* Category Cards with Gradient Background */
+.category-card {
+  transition: all 0.3s ease;
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.category-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+}
+
+.category-card .card-body {
+  position: relative;
+  z-index: 1;
+}
+
+/* Enhanced Buttons with Gradients */
+.btn {
+  border-radius: 25px;
+  padding: 0.6rem 1.8rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  border: none;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.3);
+  transform: translate(-50%, -50%);
+  transition: width 0.6s, height 0.6s;
+}
+
+.btn:hover::before {
+  width: 300px;
+  height: 300px;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(102, 126, 234, 0.5);
+}
+
+.btn-success {
+  background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+  box-shadow: 0 4px 15px rgba(17, 153, 142, 0.3);
+}
+
+.btn-success:hover {
+  background: linear-gradient(135deg, #38ef7d 0%, #11998e 100%);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(17, 153, 142, 0.5);
+}
+
+.btn-outline-primary {
+  border: 2px solid #667eea;
+  color: #667eea;
+  background: transparent;
+}
+
+.btn-outline-primary:hover {
+  background: #667eea;
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3);
+}
+
+/* Modern Pagination */
+.pagination {
+  gap: 10px;
+}
+
+.page-link {
+  border: none;
+  background: none;
+  color: #667eea;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.page-item.active .page-link {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+  transform: scale(1.1);
+}
+
+.page-link:hover {
+  background: linear-gradient(135deg, #f0f0f0 0%, #e0e0e0 100%);
+  transform: scale(1.15);
+  color: #667eea;
+}
+
+/* Enhanced Navigation Bar with SHINING LOGO */
+.navbar {
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+  backdrop-filter: blur(10px);
+}
+
+.navbar-brand {
+  font-weight: 800 !important;
+  font-size: 1.6rem !important;
+  transition: all 0.3s ease !important;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+  position: relative;
+  display: inline-flex !important;
+  align-items: center;
+  cursor: pointer;
+  overflow: visible !important;
+}
+
+/* Continuous Shining Sweep Effect */
+.navbar-brand::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(45deg,
+    transparent 30%,
+    rgba(255, 255, 255, 0.1) 40%,
+    rgba(255, 255, 255, 0.9) 50%,
+    rgba(255, 255, 255, 0.1) 60%,
+    transparent 70%);
+  animation: shine 3s infinite;
+  pointer-events: none;
+  z-index: 1;
+}
+
+@keyframes shine {
+  0% {
+    transform: translateX(-100%) translateY(-100%) rotate(30deg);
+  }
+
+  100% {
+    transform: translateX(100%) translateY(100%) rotate(30deg);
+  }
+}
+
+/* Glow Effect on Hover */
+.navbar-brand:hover {
+  transform: scale(1.1) !important;
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.9),
+  0 0 30px rgba(255, 255, 255, 0.7),
+  0 0 40px rgba(255, 226, 89, 0.5),
+  3px 3px 8px rgba(0, 0, 0, 0.4) !important;
+  animation: glow 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+  0% {
+    filter: brightness(1) drop-shadow(0 0 5px rgba(255, 255, 255, 0.5));
+  }
+
+  100% {
+    filter: brightness(1.4) drop-shadow(0 0 20px rgba(255, 255, 255, 0.8));
+  }
+}
+
+/* Logo Icon Floating and Spinning */
+.navbar-brand i {
+  display: inline-block;
+  transition: all 0.5s ease;
+  animation: float 3s ease-in-out infinite;
+  position: relative;
+  z-index: 2;
+  margin-right: 0.5rem;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.navbar-brand:hover i {
+  transform: rotate(360deg) scale(1.3);
+  color: #ffe259;
+  filter: drop-shadow(0 0 15px rgba(255, 226, 89, 1)) drop-shadow(0 0 25px rgba(255, 226, 89, 0.6));
+  animation: spin-glow 1s ease-in-out;
+}
+
+@keyframes spin-glow {
+  0% {
+    transform: rotate(0deg) scale(1);
+  }
+
+  50% {
+    transform: rotate(180deg) scale(1.4);
+  }
+
+  100% {
+    transform: rotate(360deg) scale(1.3);
+  }
+}
+
+/* Sparkling Stars Effect */
+.navbar-brand::after {
+  content: '✨';
+  position: absolute;
+  top: -12px;
+  right: -15px;
+  font-size: 1.3rem;
+  opacity: 0;
+  animation: sparkle 2.5s infinite;
+  z-index: 3;
+}
+
+@keyframes sparkle {
+  0%, 100% {
+    opacity: 0;
+    transform: scale(0.3) rotate(0deg);
+  }
+
+  25% {
+    opacity: 1;
+    transform: scale(1.3) rotate(90deg);
+  }
+
+  50% {
+    opacity: 0.7;
+    transform: scale(1) rotate(180deg);
+  }
+
+  75% {
+    opacity: 1;
+    transform: scale(1.2) rotate(270deg);
+  }
+}
+
+/* Additional sparkle on hover */
+.navbar-brand:hover::after {
+  animation: sparkle-fast 0.8s infinite;
+}
+
+@keyframes sparkle-fast {
+  0%, 100% {
+    opacity: 0;
+    transform: scale(0.5) rotate(0deg);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.5) rotate(180deg);
+  }
+}
+
+/* Logo Animation on Page Load */
+@keyframes logoFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.App-logo {
+  animation: App-logo-spin infinite 20s linear, logoFadeIn 1s ease-out forwards;
+}
+}
+
+.App-header {
+  background-color: #282c34;
+  padding: 20px;
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.main-content {
+  flex: 1;
+}
+
+/* Enhanced UI Styles for Cash & Carry Mart */
+
+/* Global Smooth Animations */
+* {
+  transition: all 0.3s ease;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.App {
+  text-align: center;
+}
+
+/* Enhanced Product Cards with Hover Effects */
+.product-card {
+  transition: all 0.3s ease;
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  background: white;
+}
+
+.product-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 12px 24px rgba(102, 126, 234, 0.2);
+}
+
+.product-card img {
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover img {
+  transform: scale(1.1);
+}
+
+.product-card .card-body {
+  padding: 1.5rem;
+}
+
+/* Category Cards with Gradient Background */
+.category-card {
+  transition: all 0.3s ease;
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.category-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+}
+
+.category-card .card-body {
+  position: relative;
+  z-index: 1;
+}
+
+/* Enhanced Buttons with Gradients */
+.btn {
+  border-radius: 25px;
+  padding: 0.6rem 1.8rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  border: none;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.3);
+  transform: translate(-50%, -50%);
+  transition: width 0.6s, height 0.6s;
+}
+
+.btn:hover::before {
+  width: 300px;
+  height: 300px;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(102, 126, 234, 0.5);
+}
+
+.btn-success {
+  background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+  box-shadow: 0 4px 15px rgba(17, 153, 142, 0.3);
+}
+
+.btn-success:hover {
+  background: linear-gradient(135deg, #38ef7d 0%, #11998e 100%);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(17, 153, 142, 0.5);
+}
+
+.btn-outline-primary {
+  border: 2px solid #667eea;
+  color: #667eea;
+  background: transparent;
+}
+
+.btn-outline-primary:hover {
+  background: #667eea;
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3);
+}
+
+/* Modern Pagination */
+.pagination {
+  gap: 10px;
+}
+
+.page-link {
+  border: none;
+  background: none;
+  color: #667eea;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.page-item.active .page-link {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+  transform: scale(1.1);
+}
+
+.page-link:hover {
+  background: linear-gradient(135deg, #f0f0f0 0%, #e0e0e0 100%);
+  transform: scale(1.15);
+  color: #667eea;
+}
+
+/* Enhanced Navigation Bar with SHINING LOGO */
+.navbar {
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+  backdrop-filter: blur(10px);
+}
+
+.navbar-brand {
+  font-weight: 800 !important;
+  font-size: 1.6rem !important;
+  transition: all 0.3s ease !important;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+  position: relative;
+  display: inline-flex !important;
+  align-items: center;
+  cursor: pointer;
+  overflow: visible !important;
+}
+
+/* Continuous Shining Sweep Effect */
+.navbar-brand::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(45deg,
+    transparent 30%,
+    rgba(255, 255, 255, 0.1) 40%,
+    rgba(255, 255, 255, 0.9) 50%,
+    rgba(255, 255, 255, 0.1) 60%,
+    transparent 70%);
+  animation: shine 3s infinite;
+  pointer-events: none;
+  z-index: 1;
+}
+
+@keyframes shine {
+  0% {
+    transform: translateX(-100%) translateY(-100%) rotate(30deg);
+  }
+
+  100% {
+    transform: translateX(100%) translateY(100%) rotate(30deg);
+  }
+}
+
+/* Glow Effect on Hover */
+.navbar-brand:hover {
+  transform: scale(1.1) !important;
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.9),
+  0 0 30px rgba(255, 255, 255, 0.7),
+  0 0 40px rgba(255, 226, 89, 0.5),
+  3px 3px 8px rgba(0, 0, 0, 0.4) !important;
+  animation: glow 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+  0% {
+    filter: brightness(1) drop-shadow(0 0 5px rgba(255, 255, 255, 0.5));
+  }
+
+  100% {
+    filter: brightness(1.4) drop-shadow(0 0 20px rgba(255, 255, 255, 0.8));
+  }
+}
+
+/* Logo Icon Floating and Spinning */
+.navbar-brand i {
+  display: inline-block;
+  transition: all 0.5s ease;
+  animation: float 3s ease-in-out infinite;
+  position: relative;
+  z-index: 2;
+  margin-right: 0.5rem;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.navbar-brand:hover i {
+  transform: rotate(360deg) scale(1.3);
+  color: #ffe259;
+  filter: drop-shadow(0 0 15px rgba(255, 226, 89, 1)) drop-shadow(0 0 25px rgba(255, 226, 89, 0.6));
+  animation: spin-glow 1s ease-in-out;
+}
+
+@keyframes spin-glow {
+  0% {
+    transform: rotate(0deg) scale(1);
+  }
+
+  50% {
+    transform: rotate(180deg) scale(1.4);
+  }
+
+  100% {
+    transform: rotate(360deg) scale(1.3);
+  }
+}
+
+/* Sparkling Stars Effect */
+.navbar-brand::after {
+  content: '✨';
+  position: absolute;
+  top: -12px;
+  right: -15px;
+  font-size: 1.3rem;
+  opacity: 0;
+  animation: sparkle 2.5s infinite;
+  z-index: 3;
+}
+
+@keyframes sparkle {
+  0%, 100% {
+    opacity: 0;
+    transform: scale(0.3) rotate(0deg);
+  }
+
+  25% {
+    opacity: 1;
+    transform: scale(1.3) rotate(90deg);
+  }
+
+  50% {
+    opacity: 0.7;
+    transform: scale(1) rotate(180deg);
+  }
+
+  75% {
+    opacity: 1;
+    transform: scale(1.2) rotate(270deg);
+  }
+}
+
+/* Additional sparkle on hover */
+.navbar-brand:hover::after {
+  animation: sparkle-fast 0.8s infinite;
+}
+
+@keyframes sparkle-fast {
+  0%, 100% {
+    opacity: 0;
+    transform: scale(0.5) rotate(0deg);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.5) rotate(180deg);
+  }
+}
+
+/* Logo Animation on Page Load */
+@keyframes logoFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.App-logo {
+  animation: App-logo-spin infinite 20s linear, logoFadeIn 1s ease-out forwards;
+}
+}
+
+.App-header {
+  background-color: #282c34;
+  padding: 20px;
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.main-content {
+  flex: 1;
+}
+
+/* Enhanced UI Styles for Cash & Carry Mart */
+
+/* Global Smooth Animations */
+* {
+  transition: all 0.3s ease;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.App {
+  text-align: center;
+}
+
+/* Enhanced Product Cards with Hover Effects */
+.product-card {
+  transition: all 0.3s ease;
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  background: white;
+}
+
+.product-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 12px 24px rgba(102, 126, 234, 0.2);
+}
+
+.product-card img {
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover img {
+  transform: scale(1.1);
+}
+
+.product-card .card-body {
+  padding: 1.5rem;
+}
+
+/* Category Cards with Gradient Background */
+.category-card {
+  transition: all 0.3s ease;
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.category-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+}
+
+.category-card .card-body {
+  position: relative;
+  z-index: 1;
+}
+
+/* Enhanced Buttons with Gradients */
+.btn {
+  border-radius: 25px;
+  padding: 0.6rem 1.8rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  border: none;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.3);
+  transform: translate(-50%, -50%);
+  transition: width 0.6s, height 0.6s;
+}
+
+.btn:hover::before {
+  width: 300px;
+  height: 300px;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(102, 126, 234, 0.5);
+}
+
+.btn-success {
+  background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+  box-shadow: 0 4px 15px rgba(17, 153, 142, 0.3);
+}
+
+.btn-success:hover {
+  background: linear-gradient(135deg, #38ef7d 0%, #11998e 100%);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(17, 153, 142, 0.5);
+}
+
+.btn-outline-primary {
+  border: 2px solid #667eea;
+  color: #667eea;
+  background: transparent;
+}
+
+.btn-outline-primary:hover {
+  background: #667eea;
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3);
+}
+
+/* Modern Pagination */
+.pagination {
+  gap: 10px;
+}
+
+.page-link {
+  border: none;
+  background: none;
+  color: #667eea;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.page-item.active .page-link {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+  transform: scale(1.1);
+}
+
+.page-link:hover {
+  background: linear-gradient(135deg, #f0f0f0 0%, #e0e0e0 100%);
+  transform: scale(1.15);
+  color: #667eea;
+}
+
+/* Enhanced Navigation Bar with SHINING LOGO */
+.navbar {
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+  backdrop-filter: blur(10px);
+}
+
+.navbar-brand {
+  font-weight: 800 !important;
+  font-size: 1.6rem !important;
+  transition: all 0.3s ease !important;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+  position: relative;
+  display: inline-flex !important;
+  align-items: center;
+  cursor: pointer;
+  overflow: visible !important;
+}
+
+/* Continuous Shining Sweep Effect */
+.navbar-brand::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(45deg,
+    transparent 30%,
+    rgba(255, 255, 255, 0.1) 40%,
+    rgba(255, 255, 255, 0.9) 50%,
+    rgba(255, 255, 255, 0.1) 60%,
+    transparent 70%);
+  animation: shine 3s infinite;
+  pointer-events: none;
+  z-index: 1;
+}
+
+@keyframes shine {
+  0% {
+    transform: translateX(-100%) translateY(-100%) rotate(30deg);
+  }
+
+  100% {
+    transform: translateX(100%) translateY(100%) rotate(30deg);
+  }
+}
+
+/* Glow Effect on Hover */
+.navbar-brand:hover {
+  transform: scale(1.1) !important;
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.9),
+  0 0 30px rgba(255, 255, 255, 0.7),
+  0 0 40px rgba(255, 226, 89, 0.5),
+  3px 3px 8px rgba(0, 0, 0, 0.4) !important;
+  animation: glow 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+  0% {
+    filter: brightness(1) drop-shadow(0 0 5px rgba(255, 255, 255, 0.5));
+  }
+
+  100% {
+    filter: brightness(1.4) drop-shadow(0 0 20px rgba(255, 255, 255, 0.8));
+  }
+}
+
+/* Logo Icon Floating and Spinning */
+.navbar-brand i {
+  display: inline-block;
+  transition: all 0.5s ease;
+  animation: float 3s ease-in-out infinite;
+  position: relative;
+  z-index: 2;
+  margin-right: 0.5rem;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.navbar-brand:hover i {
+  transform: rotate(360deg) scale(1.3);
+  color: #ffe259;
+  filter: drop-shadow(0 0 15px rgba(255, 226, 89, 1)) drop-shadow(0 0 25px rgba(255, 226, 89, 0.6));
+  animation: spin-glow 1s ease-in-out;
+}
+
+@keyframes spin-glow {
+  0% {
+    transform: rotate(0deg) scale(1);
+  }
+
+  50% {
+    transform: rotate(180deg) scale(1.4);
+  }
+
+  100% {
+    transform: rotate(360deg) scale(1.3);
+  }
+}
+
+/* Sparkling Stars Effect */
+.navbar-brand::after {
+  content: '✨';
+  position: absolute;
+  top: -12px;
+  right: -15px;
+  font-size: 1.3rem;
+  opacity: 0;
+  animation: sparkle 2.5s infinite;
+  z-index: 3;
+}
+
+@keyframes sparkle {
+  0%, 100% {
+    opacity: 0;
+    transform: scale(0.3) rotate(0deg);
+  }
+
+  25% {
+    opacity: 1;
+    transform: scale(1.3) rotate(90deg);
+  }
+
+  50% {
+    opacity: 0.7;
+    transform: scale(1) rotate(180deg);
+  }
+
+  75% {
+    opacity: 1;
+    transform: scale(1.2) rotate(270deg);
+  }
+}
+
+/* Additional sparkle on hover */
+.navbar-brand:hover::after {
+  animation: sparkle-fast 0.8s infinite;
+}
+
+@keyframes sparkle-fast {
+  0%, 100% {
+    opacity: 0;
+    transform: scale(0.5) rotate(0deg);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.5) rotate(180deg);
+  }
+}
+
+/* Logo Animation on Page Load */
+@keyframes logoFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.App-logo {
+  animation: App-logo-spin infinite 20s linear, logoFadeIn 1s ease-out forwards;
+}
+}
+
+.App-header {
+  background-color: #282c34;
+  padding: 20px;
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.main-content {
+  flex: 1;
+}
+
+/* Enhanced UI Styles for Cash & Carry Mart */
+
+/* Global Smooth Animations */
+* {
+  transition: all 0.3s ease;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.App {
+  text-align: center;
+}
+
+/* Enhanced Product Cards with Hover Effects */
+.product-card {
+  transition: all 0.3s ease;
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  background: white;
+}
+
+.product-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 12px 24px rgba(102, 126, 234, 0.2);
+}
+
+.product-card img {
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover img {
+  transform: scale(1.1);
+}
+
+.product-card .card-body {
+  padding: 1.5rem;
+}
+
+/* Category Cards with Gradient Background */
+.category-card {
+  transition: all 0.3s ease;
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.category-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+}
+
+.category-card .card-body {
+  position: relative;
+  z-index: 1;
+}
+
+/* Enhanced Buttons with Gradients */
+.btn {
+  border-radius: 25px;
+  padding: 0.6rem 1.8rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  border: none;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.3);
+  transform: translate(-50%, -50%);
+  transition: width 0.6s, height 0.6s;
+}
+
+.btn:hover::before {
+  width: 300px;
+  height: 300px;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(102, 126, 234, 0.5);
+}
+
+.btn-success {
+  background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+  box-shadow: 0 4px 15px rgba(17, 153, 142, 0.3);
+}
+
+.btn-success:hover {
+  background: linear-gradient(135deg, #38ef7d 0%, #11998e 100%);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(17, 153, 142, 0.5);
+}
+
+.btn-outline-primary {
+  border: 2px solid #667eea;
+  color: #667eea;
+  background: transparent;
+}
+
+.btn-outline-primary:hover {
+  background: #667eea;
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3);
+}
+
+/* Modern Pagination */
+.pagination {
+  gap: 10px;
+}
+
+.page-link {
+  border: none;
+  background: none;
+  color: #667eea;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.page-item.active .page-link {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+  transform: scale(1.1);
+}
+
+.page-link:hover {
+  background: linear-gradient(135deg, #f0f0f0 0%, #e0e0e0 100%);
+  transform: scale(1.15);
+  color: #667eea;
+}
+
+/* Enhanced Navigation Bar with SHINING LOGO */
+.navbar {
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+  backdrop-filter: blur(10px);
+}
+
+.navbar-brand {
+  font-weight: 800 !important;
+  font-size: 1.6rem !important;
+  transition: all 0.3s ease !important;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+  position: relative;
+  display: inline-flex !important;
+  align-items: center;
+  cursor: pointer;
+  overflow: visible !important;
+}
+
+/* Continuous Shining Sweep Effect */
+.navbar-brand::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(45deg,
+    transparent 30%,
+    rgba(255, 255, 255, 0.1) 40%,
+    rgba(255, 255, 255, 0.9) 50%,
+    rgba(255, 255, 255, 0.1) 60%,
+    transparent 70%);
+  animation: shine 3s infinite;
+  pointer-events: none;
+  z-index: 1;
+}
+
+@keyframes shine {
+  0% {
+    transform: translateX(-100%) translateY(-100%) rotate(30deg);
+  }
+
+  100% {
+    transform: translateX(100%) translateY(100%) rotate(30deg);
+  }
+}
+
+/* Glow Effect on Hover */
+.navbar-brand:hover {
+  transform: scale(1.1) !important;
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.9),
+  0 0 30px rgba(255, 255, 255, 0.7),
+  0 0 40px rgba(255, 226, 89, 0.5),
+  3px 3px 8px rgba(0, 0, 0, 0.4) !important;
+  animation: glow 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+  0% {
+    filter: brightness(1) drop-shadow(0 0 5px rgba(255, 255, 255, 0.5));
+  }
+
+  100% {
+    filter: brightness(1.4) drop-shadow(0 0 20px rgba(255, 255, 255, 0.8));
+  }
+}
+
+/* Logo Icon Floating and Spinning */
+.navbar-brand i {
+  display: inline-block;
+  transition: all 0.5s ease;
+  animation: float 3s ease-in-out infinite;
+  position: relative;
+  z-index: 2;
+  margin-right: 0.5rem;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.navbar-brand:hover i {
+  transform: rotate(360deg) scale(1.3);
+  color: #ffe259;
+  filter: drop-shadow(0 0 15px rgba(255, 226, 89, 1)) drop-shadow(0 0 25px rgba(255, 226, 89, 0.6));
+  animation: spin-glow 1s ease-in-out;
+}
+
+@keyframes spin-glow {
+  0% {
+    transform: rotate(0deg) scale(1);
+  }
+
+  50% {
+    transform: rotate(180deg) scale(1.4);
+  }
+
+  100% {
+    transform: rotate(360deg) scale(1.3);
+  }
+}
+
+/* Sparkling Stars Effect */
+.navbar-brand::after {
+  content: '✨';
+  position: absolute;
+  top: -12px;
+  right: -15px;
+  font-size: 1.3rem;
+  opacity: 0;
+  animation: sparkle 2.5s infinite;
+  z-index: 3;
+}
+
+@keyframes sparkle {
+  0%, 100% {
+    opacity: 0;
+    transform: scale(0.3) rotate(0deg);
+  }
+
+  25% {
+    opacity: 1;
+    transform: scale(1.3) rotate(90deg);
+  }
+
+  50% {
+    opacity: 0.7;
+    transform: scale(1) rotate(180deg);
+  }
+
+  75% {
+    opacity: 1;
+    transform: scale(1.2) rotate(270deg);
+  }
+}
+
+/* Additional sparkle on hover */
+.navbar-brand:hover::after {
+  animation: sparkle-fast 0.8s infinite;
+}
+
+@keyframes sparkle-fast {
+  0%, 100% {
+    opacity: 0;
+    transform: scale(0.5) rotate(0deg);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.5) rotate(180deg);
+  }
+}
+
+/* Logo Animation on Page Load */
+@keyframes logoFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.App-logo {
+  animation: App-logo-spin infinite 20s linear, logoFadeIn 1s ease-out forwards;
+}
+}
+
+.App-header {
+  background-color: #282c34;
+  padding: 20px;
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.main-content {
+  flex: 1;
+}
+
+/* Enhanced UI Styles for Cash & Carry Mart */
+
+/* Global Smooth Animations */
+* {
+  transition: all 0.3s ease;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.App {
+  text-align: center;
+}
+
+/* Enhanced Product Cards with Hover Effects */
+.product-card {
+  transition: all 0.3s ease;
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  background: white;
+}
+
+.product-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 12px 24px rgba(102, 126, 234, 0.2);
+}
+
+.product-card img {
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover img {
+  transform: scale(1.1);
+}
+
+.product-card .card-body {
+  padding: 1.5rem;
+}
+
+/* Category Cards with Gradient Background */
+.category-card {
+  transition: all 0.3s ease;
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.category-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+}
+
+.category-card .card-body {
+  position: relative;
+  z-index: 1;
+}
+
+/* Enhanced Buttons with Gradients */
+.btn {
+  border-radius: 25px;
+  padding: 0.6rem 1.8rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  border: none;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.3);
+  transform: translate(-50%, -50%);
+  transition: width 0.6s, height 0.6s;
+}
+
+.btn:hover::before {
+  width: 300px;
+  height: 300px;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(102, 126, 234, 0.5);
+}
+
+.btn-success {
+  background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+  box-shadow: 0 4px 15px rgba(17, 153, 142, 0.3);
+}
+
+.btn-success:hover {
+  background: linear-gradient(135deg, #38ef7d 0%, #11998e 100%);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(17, 153, 142, 0.5);
+}
+
+.btn-outline-primary {
+  border: 2px solid #667eea;
+  color: #667eea;
+  background: transparent;
+}
+
+.btn-outline-primary:hover {
+  background: #667eea;
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3);
+}
+
+/* Modern Pagination */
+.pagination {
+  gap: 10px;
+}
+
+.page-link {
+  border: none;
+  background: none;
+  color: #667eea;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.page-item.active .page-link {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+  transform: scale(1.1);
+}
+
+.page-link:hover {
+  background: linear-gradient(135deg, #f0f0f0 0%, #e0e0e0 100%);
+  transform: scale(1.15);
+  color: #667eea;
+}
+
+/* Enhanced Navigation Bar with SHINING LOGO */
+.navbar {
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+  backdrop-filter: blur(10px);
+}
+
+.navbar-brand {
+  font-weight: 800 !important;
+  font-size: 1.6rem !important;
+  transition: all 0.3s ease !important;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+  position: relative;
+  display: inline-flex !important;
+  align-items: center;
+  cursor: pointer;
+  overflow: visible !important;
+}
+
+/* Continuous Shining Sweep Effect */
+.navbar-brand::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(45deg,
+    transparent 30%,
+    rgba(255, 255, 255, 0.1) 40%,
+    rgba(255, 255, 255, 0.9) 50%,
+    rgba(255, 255, 255, 0.1) 60%,
+    transparent 70%);
+  animation: shine 3s infinite;
+  pointer-events: none;
+  z-index: 1;
+}
+
+@keyframes shine {
+  0% {
+    transform: translateX(-100%) translateY(-100%) rotate(30deg);
+  }
+
+  100% {
+    transform: translateX(100%) translateY(100%) rotate(30deg);
+  }
+}
+
+/* Glow Effect on Hover */
+.navbar-brand:hover {
+  transform: scale(1.1) !important;
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.9),
+  0 0 30px rgba(255, 255, 255, 0.7),
+  0 0 40px rgba(255, 226, 89, 0.5),
+  3px 3px 8px rgba(0, 0, 0, 0.4) !important;
+  animation: glow 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+  0% {
+    filter: brightness(1) drop-shadow(0 0 5px rgba(255, 255, 255, 0.5));
+  }
+
+  100% {
+    filter: brightness(1.4) drop-shadow(0 0 20px rgba(255, 255, 255, 0.8));
+  }
+}
+
+/* Logo Icon Floating and Spinning */
+.navbar-brand i {
+  display: inline-block;
+  transition: all 0.5s ease;
+  animation: float 3s ease-in-out infinite;
+  position: relative;
+  z-index: 2;
+  margin-right: 0.5rem;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.navbar-brand:hover i {
+  transform: rotate(360deg) scale(1.3);
+  color: #ffe259;
+  filter: drop-shadow(0 0 15px rgba(255, 226, 89, 1)) drop-shadow(0 0 25px rgba(255, 226, 89, 0.6));
+  animation: spin-glow 1s ease-in-out;
+}
+
+@keyframes spin-glow {
+  0% {
+    transform: rotate(0deg) scale(1);
+  }
+
+  50% {
+    transform: rotate(180deg) scale(1.4);
+  }
+
+  100% {
+    transform: rotate(360deg) scale(1.3);
+  }
+}
+
+/* Sparkling Stars Effect */
+.navbar-brand::after {
+  content: '✨';
+  position: absolute;
+  top: -12px;
+  right: -15px;
+  font-size: 1.3rem;
+  opacity: 0;
+  animation: sparkle 2.5s infinite;
+  z-index: 3;
+}
+
+@keyframes sparkle {
+  0%, 100% {
+    opacity: 0;
+    transform: scale(0.3) rotate(0deg);
+  }
+
+  25% {
+    opacity: 1;
+    transform: scale(1.3) rotate(90deg);
+  }
+
+  50% {
+    opacity: 0.7;
+    transform: scale(1) rotate(180deg);
+  }
+
+  75% {
+    opacity: 1;
+    transform: scale(1.2) rotate(270deg);
+  }
+}
+
+/* Additional sparkle on hover */
+.navbar-brand:hover::after {
+  animation: sparkle-fast 0.8s infinite;
+}
+
+@keyframes sparkle-fast {
+  0%, 100% {
+    opacity: 0;
+    transform: scale(0.5) rotate(0deg);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.5) rotate(180deg);
+  }
+}
+
+/* Logo Animation on Page Load */
+@keyframes logoFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.App-logo {
+  animation: App-logo-spin infinite 20s linear, logoFadeIn 1s ease-out forwards;
+}
+}
+
+.App-header {
+  background-color: #282c34;
+  padding: 20px;
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.main-content {
+  flex: 1;
+}
+
+/* Enhanced UI Styles for Cash & Carry Mart */
+
+/* Global Smooth Animations */
+* {
+  transition: all 0.3s ease;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.App {
+  text-align: center;
+}
+
+/* Enhanced Product Cards with Hover Effects */
+.product-card {
+  transition: all 0.3s ease;
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  background: white;
+}
+
+.product-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 12px 24px rgba(102, 126, 234, 0.2);
+}
+
+.product-card img {
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover img {
+  transform: scale(1.1);
+}
+
+.product-card .card-body {
+  padding: 1.5rem;
+}
+
+/* Category Cards with Gradient Background */
+.category-card {
+  transition: all 0.3s ease;
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.category-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+}
+
+.category-card .card-body {
+  position: relative;
+  z-index: 1;
+}
+
+/* Enhanced Buttons with Gradients */
+.btn {
+  border-radius: 25px;
+  padding: 0.6rem 1.8rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  border: none;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.3);
+  transform: translate(-50%, -50%);
+  transition: width 0.6s, height 0.6s;
+}
+
+.btn:hover::before {
+  width: 300px;
+  height: 300px;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(102, 126, 234, 0.5);
+}
+
+.btn-success {
+  background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+  box-shadow: 0 4px 15px rgba(17, 153, 142, 0.3);
+}
+
+.btn-success:hover {
+  background: linear-gradient(135deg, #38ef7d 0%, #11998e 100%);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(17, 153, 142, 0.5);
+}
+
+.btn-outline-primary {
+  border: 2px solid #667eea;
+  color: #667eea;
+  background: transparent;
+}
+
+.btn-outline-primary:hover {
+  background: #667eea;
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3);
+}
+
+/* Modern Pagination */
+.pagination {
+  gap: 10px;
+}
+
+.page-link {
+  border: none;
+  background: none;
+  color: #667eea;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.page-item.active .page-link {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+  transform: scale(1.1);
+}
+
+.page-link:hover {
+  background: linear-gradient(135deg, #f0f0f0 0%, #e0e0e0 100%);
+  transform: scale(1.15);
+  color: #667eea;
+}
+
+/* Enhanced Navigation Bar with SHINING LOGO */
+.navbar {
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+  backdrop-filter: blur(10px);
+}
+
+.navbar-brand {
+  font-weight: 800 !important;
+  font-size: 1.6rem !important;
+  transition: all 0.3s ease !important;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+  position: relative;
+  display: inline-flex !important;
+  align-items: center;
+  cursor: pointer;
+  overflow: visible !important;
+}
+
+/* Continuous Shining Sweep Effect */
+.navbar-brand::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(45deg,
+    transparent 30%,
+    rgba(255, 255, 255, 0.1) 40%,
+    rgba(255, 255, 255, 0.9) 50%,
+    rgba(255, 255, 255, 0.1) 60%,
+    transparent 70%);
+  animation: shine 3s infinite;
+  pointer-events: none;
+  z-index: 1;
+}
+
+@keyframes shine {
+  0% {
+    transform: translateX(-100%) translateY(-100%) rotate(30deg);
+  }
+
+  100% {
+    transform: translateX(100%) translateY(100%) rotate(30deg);
+  }
+}
+
+/* Glow Effect on Hover */
+.navbar-brand:hover {
+  transform: scale(1.1) !important;
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.9),
+  0 0 30px rgba(255, 255, 255, 0.7),
+  0 0 40px rgba(255, 226, 89, 0.5),
+  3px 3px 8px rgba(0, 0, 0, 0.4) !important;
+  animation: glow 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+  0% {
+    filter: brightness(1) drop-shadow(0 0 5px rgba(255, 255, 255, 0.5));
+  }
+
+  100% {
+    filter: brightness(1.4) drop-shadow(0 0 20px rgba(255, 255, 255, 0.8));
+  }
+}
+
+/* Logo Icon Floating and Spinning */
+.navbar-brand i {
+  display: inline-block;
+  transition: all 0.5s ease;
+  animation: float 3s ease-in-out infinite;
+  position: relative;
+  z-index: 2;
+  margin-right: 0.5rem;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.navbar-brand:hover i {
+  transform: rotate(360deg) scale(1.3);
+  color: #ffe259;
+  filter: drop-shadow(0 0 15px rgba(255, 226, 89, 1)) drop-shadow(0 0 25px rgba(255, 226, 89, 0.6));
+  animation: spin-glow 1s ease-in-out;
+}
+
+@keyframes spin-glow {
+  0% {
+    transform: rotate(0deg) scale(1);
+  }
+
+  50% {
+    transform: rotate(180deg) scale(1.4);
+  }
+
+  100% {
+    transform: rotate(360deg) scale(1.3);
+  }
+}
+
+/* Sparkling Stars Effect */
+.navbar-brand::after {
+  content: '✨';
+  position: absolute;
+  top: -12px;
+  right: -15px;
+  font-size: 1.3rem;
+  opacity: 0;
+  animation: sparkle 2.5s infinite;
+  z-index: 3;
+}
+
+@keyframes sparkle {
+  0%, 100% {
+    opacity: 0;
+    transform: scale(0.3) rotate(0deg);
+  }
+
+  25% {
+    opacity: 1;
+    transform: scale(1.3) rotate(90deg);
+  }
+
+  50% {
+    opacity: 0.7;
+    transform: scale(1) rotate(180deg);
+  }
+
+  75% {
+    opacity: 1;
+    transform: scale(1.2) rotate(270deg);
+  }
+}
+
+/* Additional sparkle on hover */
+.navbar-brand:hover::after {
+  animation: sparkle-fast 0.8s infinite;
+}
+
+@keyframes sparkle-fast {
+  0%, 100% {
+    opacity: 0;
+    transform: scale(0.5) rotate(0deg);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.5) rotate(180deg);
+  }
+}
+
+/* Logo Animation on Page Load */
+@keyframes logoFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.App-logo {
+  animation: App-logo-spin infinite 20s linear, logoFadeIn 1s ease-out forwards;
+}
+}
+
+.App-header {
+  background-color: #282c34;
+  padding: 20px;
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.main-content {
+  flex: 1;
+}
+
+/* Enhanced UI Styles for Cash & Carry Mart */
+
+/* Global Smooth Animations */
+* {
+  transition: all 0.3s ease;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.App {
+  text-align: center;
+}
+
+/* Enhanced Product Cards with Hover Effects */
+.product-card {
+  transition: all 0.3s ease;
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  background: white;
+}
+
+.product-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 12px 24px rgba(102, 126, 234, 0.2);
+}
+
+.product-card img {
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover img {
+  transform: scale(1.1);
+}
+
+.product-card .card-body {
+  padding: 1.5rem;
+}
+
+/* Category Cards with Gradient Background */
+.category-card {
+  transition: all 0.3s ease;
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.category-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+}
+
+.category-card .card-body {
+  position: relative;
+  z-index: 1;
+}
+
+/* Enhanced Buttons with Gradients */
+.btn {
+  border-radius: 25px;
+  padding: 0.6rem 1.8rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  border: none;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.3);
+  transform: translate(-50%, -50%);
+  transition: width 0.6s, height 0.6s;
+}
+
+.btn:hover::before {
+  width: 300px;
+  height: 300px;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(102, 126, 234, 0.5);
+}
+
+.btn-success {
+  background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+  box-shadow: 0 4px 15px rgba(17, 153, 142, 0.3);
+}
+
+.btn-success:hover {
+  background: linear-gradient(135deg, #38ef7d 0%, #11998e 100%);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(17, 153, 142, 0.5);
+}
+
+.btn-outline-primary {
+  border: 2px solid #667eea;
+  color: #667eea;
+  background: transparent;
+}
+
+.btn-outline-primary:hover {
+  background: #667eea;
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3);
+}
+
+/* Modern Pagination */
+.pagination {
+  gap: 10px;
+}
+
+.page-link {
+  border: none;
+  background: none;
+  color: #667eea;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.page-item.active .page-link {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+  transform: scale(1.1);
+}
+
+.page-link:hover {
+  background: linear-gradient(135deg, #f0f0f0 0%, #e0e0e0 100%);
+  transform: scale(1.15);
+  color: #667eea;
+}
+
+/* Enhanced Navigation Bar with SHINING LOGO */
+.navbar {
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+  backdrop-filter: blur(10px);
+}
+
+.navbar-brand {
+  font-weight: 800 !important;
+  font-size: 1.6rem !important;
+  transition: all 0.3s ease !important;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+  position: relative;
+  display: inline-flex !important;
+  align-items: center;
+  cursor: pointer;
+  overflow: visible !important;
+}
+
+/* Continuous Shining Sweep Effect */
+.navbar-brand::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(45deg,
+    transparent 30%,
+    rgba(255, 255, 255, 0.1) 40%,
+    rgba(255, 255, 255, 0.9) 50%,
+    rgba(255, 255, 255, 0.1) 60%,
+    transparent 70%);
+  animation: shine 3s infinite;
+  pointer-events: none;
+  z-index: 1;
+}
+
+@keyframes shine {
+  0% {
+    transform: translateX(-100%) translateY(-100%) rotate(30deg);
+  }
+
+  100% {
+    transform: translateX(100%) translateY(100%) rotate(30deg);
+  }
+}
+
+/* Glow Effect on Hover */
+.navbar-brand:hover {
+  transform: scale(1.1) !important;
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.9),
+  0 0 30px rgba(255, 255, 255, 0.7),
+  0 0 40px rgba(255, 226, 89, 0.5),
+  3px 3px 8px rgba(0, 0, 0, 0.4) !important;
+  animation: glow 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+  0% {
+    filter: brightness(1) drop-shadow(0 0 5px rgba(255, 255, 255, 0.5));
+  }
+
+  100% {
+    filter: brightness(1.4) drop-shadow(0 0 20px rgba(255, 255, 255, 0.8));
+  }
+}
+
+/* Logo Icon Floating and Spinning */
+.navbar-brand i {
+  display: inline-block;
+  transition: all 0.5s ease;
+  animation: float 3s ease-in-out infinite;
+  position: relative;
+  z-index: 2;
+  margin-right: 0.5rem;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.navbar-brand:hover i {
+  transform: rotate(360deg) scale(1.3);
+  color: #ffe259;
+  filter: drop-shadow(0 0 15px rgba(255, 226, 89, 1)) drop-shadow(0 0 25px rgba(255, 226, 89, 0.6));
+  animation: spin-glow 1s ease-in-out;
+}
+
+@keyframes spin-glow {
+  0% {
+    transform: rotate(0deg) scale(1);
+  }
+
+  50% {
+    transform: rotate(180deg) scale(1.4);
+  }
+
+  100% {
+    transform: rotate(360deg) scale(1.3);
+  }
+}
+
+/* Sparkling Stars Effect */
+.navbar-brand::after {
+  content: '✨';
+  position: absolute;
+  top: -12px;
+  right: -15px;
+  font-size: 1.3rem;
+  opacity: 0;
+  animation: sparkle 2.5s infinite;
+  z-index: 3;
+}
+
+@keyframes sparkle {
+  0%, 100% {
+    opacity: 0;
+    transform: scale(0.3) rotate(0deg);
+  }
+
+  25% {
+    opacity: 1;
+    transform: scale(1.3) rotate(90deg);
+  }
+
+  50% {
+    opacity: 0.7;
+    transform: scale(1) rotate(180deg);
+  }
+
+  75% {
+    opacity: 1;
+    transform: scale(1.2) rotate(270deg);
+  }
+}
+
+/* Additional sparkle on hover */
+.navbar-brand:hover::after {
+  animation: sparkle-fast 0.8s infinite;
+}
+
+@keyframes sparkle-fast {
+  0%, 100% {
+    opacity: 0;
+    transform: scale(0.5) rotate(0deg);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.5) rotate(180deg);
+  }
+}
+
+/* Logo Animation on Page Load */
+@keyframes logoFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.App-logo {
+  animation: App-logo-spin infinite 20s linear, logoFadeIn 1s ease-out forwards;
+}
+}
+
+.App-header {
+  background-color: #282c34;
+  padding: 20px;
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.main-content {
+  flex: 1;
+}
+
+/* Enhanced UI Styles for Cash & Carry Mart */
+
+/* Global Smooth Animations */
+* {
+  transition: all 0.3s ease;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.App {
+  text-align: center;
+}
+
+/* Enhanced Product Cards with Hover Effects */
+.product-card {
+  transition: all 0.3s ease;
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  background: white;
+}
+
+.product-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 12px 24px rgba(102, 126, 234, 0.2);
+}
+
+.product-card img {
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover img {
+  transform: scale(1.1);
+}
+
+.product-card .card-body {
+  padding: 1.5rem;
+}
+
+/* Category Cards with Gradient Background */
+.category-card {
+  transition: all 0.3s ease;
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.category-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+}
+
+.category-card .card-body {
+  position: relative;
+  z-index: 1;
+}
+
+/* Enhanced Buttons with Gradients */
+.btn {
+  border-radius: 25px;
+  padding: 0.6rem 1.8rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  border: none;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.3);
+  transform: translate(-50%, -50%);
+  transition: width 0.6s, height 0.6s;
+}
+
+.btn:hover::before {
+  width: 300px;
+  height: 300px;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(102, 126, 234, 0.5);
+}
+
+.btn-success {
+  background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+  box-shadow: 0 4px 15px rgba(17, 153, 142, 0.3);
+}
+
+.btn-success:hover {
+  background: linear-gradient(135deg, #38ef7d 0%, #11998e 100%);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(17, 153, 142, 0.5);
+}
+
+.btn-outline-primary {
+  border: 2px solid #667eea;
+  color: #667eea;
+  background: transparent;
+}
+
+.btn-outline-primary:hover {
+  background: #667eea;
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3);
+}
+
+/* Modern Pagination */
+.pagination {
+  gap: 10px;
+}
+
+.page-link {
+  border: none;
+  background: none;
+  color: #667eea;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.page-item.active .page-link {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+  transform: scale(1.1);
+}
+
+.page-link:hover {
+  background: linear-gradient(135deg, #f0f0f0 0%, #e0e0e0 100%);
+  transform: scale(1.15);
+  color: #667eea;
+}
+
+/* Enhanced Navigation Bar with SHINING LOGO */
+.navbar {
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+  backdrop-filter: blur(10px);
+}
+
+.navbar-brand {
+  font-weight: 800 !important;
+  font-size: 1.6rem !important;
+  transition: all 0.3s ease !important;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+  position: relative;
+  display: inline-flex !important;
+  align-items: center;
+  cursor: pointer;
+  overflow: visible !important;
+}
+
+/* Continuous Shining Sweep Effect */
+.navbar-brand::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(45deg,
+    transparent 30%,
+    rgba(255, 255, 255, 0.1) 40%,
+    rgba(255, 255, 255, 0.9) 50%,
+    rgba(255, 255, 255, 0.1) 60%,
+    transparent 70%);
+  animation: shine 3s infinite;
+  pointer-events: none;
+  z-index: 1;
+}
+
+@keyframes shine {
+  0% {
+    transform: translateX(-100%) translateY(-100%) rotate(30deg);
+  }
+
+  100% {
+    transform: translateX(100%) translateY(100%) rotate(30deg);
+  }
+}
+
+/* Glow Effect on Hover */
+.navbar-brand:hover {
+  transform: scale(1.1) !important;
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.9),
+  0 0 30px rgba(255, 255, 255, 0.7),
+  0 0 40px rgba(255, 226, 89, 0.5),
+  3px 3px 8px rgba(0, 0, 0, 0.4) !important;
+  animation: glow 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+  0% {
+    filter: brightness(1) drop-shadow(0 0 5px rgba(255, 255, 255, 0.5));
+  }
+
+  100% {
+    filter: brightness(1.4) drop-shadow(0 0 20px rgba(255, 255, 255, 0.8));
+  }
+}
+
+/* Logo Icon Floating and Spinning */
+.navbar-brand i {
+  display: inline-block;
+  transition: all 0.5s ease;
+  animation: float 3s ease-in-out infinite;
+  position: relative;
+  z-index: 2;
+  margin-right: 0.5rem;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.navbar-brand:hover i {
+  transform: rotate(360deg) scale(1.3);
+  color: #ffe259;
+  filter: drop-shadow(0 0 15px rgba(255, 226, 89, 1)) drop-shadow(0 0 25px rgba(255, 226, 89, 0.6));
+  animation: spin-glow 1s ease-in-out;
+}
+
+@keyframes spin-glow {
+  0% {
+    transform: rotate(0deg) scale(1);
+  }
+
+  50% {
+    transform: rotate(180deg) scale(1.4);
+  }
+
+  100% {
+    transform: rotate(360deg) scale(1.3);
+  }
+}
+
+/* Sparkling Stars Effect */
+.navbar-brand::after {
+  content: '✨';
+  position: absolute;
+  top: -12px;
+  right: -15px;
+  font-size: 1.3rem;
+  opacity: 0;
+  animation: sparkle 2.5s infinite;
+  z-index: 3;
+}
+
+@keyframes sparkle {
+  0%, 100% {
+    opacity: 0;
+    transform: scale(0.3) rotate(0deg);
+  }
+
+  25% {
+    opacity: 1;
+    transform: scale(1.3) rotate(90deg);
+  }
+
+  50% {
+    opacity: 0.7;
+    transform: scale(1) rotate(180deg);
+  }
+
+  75% {
+    opacity: 1;
+    transform: scale(1.2) rotate(270deg);
+  }
+}
+
+/* Additional sparkle on hover */
+.navbar-brand:hover::after {
+  animation: sparkle-fast 0.8s infinite;
+}
+
+@keyframes sparkle-fast {
+  0%, 100% {
+    opacity: 0;
+    transform: scale(0.5) rotate(0deg);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.5) rotate(180deg);
+  }
+}
+
+/* Logo Animation on Page Load */
+@keyframes logoFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.App-logo {
+  animation: App-logo-spin infinite 20s linear, logoFadeIn 1s ease-out forwards;
+}
+}
+
+.App-header {
+  background-color: #282c34;
+  padding: 20px;
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.main-content {
+  flex: 1;
+}
+
+/* Enhanced UI Styles for Cash & Carry Mart */
+
+/* Global Smooth Animations */
+* {
+  transition: all 0.3s ease;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.App {
+  text-align: center;
+}
+
+/* Enhanced Product Cards with Hover Effects */
+.product-card {
+  transition: all 0.3s ease;
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  background: white;
+}
+
+.product-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 12px 24px rgba(102, 126, 234, 0.2);
+}
+
+.product-card img {
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover img {
+  transform: scale(1.1);
+}
+
+.product-card .card-body {
+  padding: 1.5rem;
+}
+
+/* Category Cards with Gradient Background */
+.category-card {
+  transition: all 0.3s ease;
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.category-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+}
+
+.category-card .card-body {
+  position: relative;
+  z-index: 1;
+}
+
+/* Enhanced Buttons with Gradients */
+.btn {
+  border-radius: 25px;
+  padding: 0.6rem 1.8rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  border: none;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.3);
+  transform: translate(-50%, -50%);
+  transition: width 0.6s, height 0.6s;
+}
+
+.btn:hover::before {
+  width: 300px;
+  height: 300px;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(102, 126, 234, 0.5);
+}
+
+.btn-success {
+  background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+  box-shadow: 0 4px 15px rgba(17, 153, 142, 0.3);
+}
+
+.btn-success:hover {
+  background: linear-gradient(135deg, #38ef7d 0%, #11998e 100%);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(17, 153, 142, 0.5);
+}
+
+.btn-outline-primary {
+  border: 2px solid #667eea;
+  color: #667eea;
+  background: transparent;
+}
+
+.btn-outline-primary:hover {
+  background: #667eea;
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3);
+}
+
+/* Modern Pagination */
+.pagination {
+  gap: 10px;
+}
+
+.page-link {
+  border: none;
+  background: none;
+  color: #667eea;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.page-item.active .page-link {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+  transform: scale(1.1);
+}
+
+.page-link:hover {
+  background: linear-gradient(135deg, #f0f0f0 0%, #e0e0e0 100%);
+  transform: scale(1.15);
+  color: #667eea;
+}
+
+/* Enhanced Navigation Bar with SHINING LOGO */
+.navbar {
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+  backdrop-filter: blur(10px);
+}
+
+.navbar-brand {
+  font-weight: 800 !important;
+  font-size: 1.6rem !important;
+  transition: all 0.3s ease !important;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+  position: relative;
+  display: inline-flex !important;
+  align-items: center;
+  cursor: pointer;
+  overflow: visible !important;
+}
+
+/* Continuous Shining Sweep Effect */
+.navbar-brand::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(45deg,
+    transparent 30%,
+    rgba(255, 255, 255, 0.1) 40%,
+    rgba(255, 255, 255, 0.9) 50%,
+    rgba(255, 255, 255, 0.1) 60%,
+    transparent 70%);
+  animation: shine 3s infinite;
+  pointer-events: none;
+  z-index: 1;
+}
+
+@keyframes shine {
+  0% {
+    transform: translateX(-100%) translateY(-100%) rotate(30deg);
+  }
+
+  100% {
+    transform: translateX(100%) translateY(100%) rotate(30deg);
+  }
+}
+
+/* Glow Effect on Hover */
+.navbar-brand:hover {
+  transform: scale(1.1) !important;
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.9),
+  0 0 30px rgba(255, 255, 255, 0.7),
+  0 0 40px rgba(255, 226, 89, 0.5),
+  3px 3px 8px rgba(0, 0, 0, 0.4) !important;
+  animation: glow 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+  0% {
+    filter: brightness(1) drop-shadow(0 0 5px rgba(255, 255, 255, 0.5));
+  }
+
+  100% {
+    filter: brightness(1.4) drop-shadow(0 0 20px rgba(255, 255, 255, 0.8));
+  }
+}
+
+/* Logo Icon Floating and Spinning */
+.navbar-brand i {
+  display: inline-block;
+  transition: all 0.5s ease;
+  animation: float 3s ease-in-out infinite;
+  position: relative;
+  z-index: 2;
+  margin-right: 0.5rem;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.navbar-brand:hover i {
+  transform: rotate(360deg) scale(1.3);
+  color: #ffe259;
+  filter: drop-shadow(0 0 15px rgba(255, 226, 89, 1)) drop-shadow(0 0 25px rgba(255, 226, 89, 0.6));
+  animation: spin-glow 1s ease-in-out;
+}
+
+@keyframes spin-glow {
+  0% {
+    transform: rotate(0deg) scale(1);
+  }
+
+  50% {
+    transform: rotate(180deg) scale(1.4);
+  }
+
+  100% {
+    transform: rotate(360deg) scale(1.3);
+  }
+}
+
+/* Sparkling Stars Effect */
+.navbar-brand::after {
+  content: '✨';
+  position: absolute;
+  top: -12px;
+  right: -15px;
+  font-size: 1.3rem;
+  opacity: 0;
+  animation: sparkle 2.5s infinite;
+  z-index: 3;
+}
+
+@keyframes sparkle {
+  0%, 100% {
+    opacity: 0;
+    transform: scale(0.3) rotate(0deg);
+  }
+
+  25% {
+    opacity: 1;
+    transform: scale(1.3) rotate(90deg);
+  }
+
+  50% {
+    opacity: 0.7;
+    transform: scale(1) rotate(180deg);
+  }
+
+  75% {
+    opacity: 1;
+    transform: scale(1.2) rotate(270deg);
+  }
+}
+
+/* Additional sparkle on hover */
+.navbar-brand:hover::after {
+  animation: sparkle-fast 0.8s infinite;
+}
+
+@keyframes sparkle-fast {
+  0%, 100% {
+    opacity: 0;
+    transform: scale(0.5) rotate(0deg);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.5) rotate(180deg);
+  }
+}
+
+/* Logo Animation on Page Load */
+@keyframes logoFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.App-logo {
+  animation: App-logo-spin infinite 20s linear, logoFadeIn 1s ease-out forwards;
+}
+}
+
+.App-header {
+  background-color: #282c34;
+  padding: 20px;
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.main-content {
+  flex: 1;
+}
+
+/* Enhanced UI Styles for Cash & Carry Mart */
+
+/* Global Smooth Animations */
+* {
+  transition: all 0.3s ease;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.App {
+  text-align: center;
+}
+
+/* Enhanced Product Cards with Hover Effects */
+.product-card {
+  transition: all 0.3s ease;
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  background: white;
+}
+
+.product-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 12px 24px rgba(102, 126, 234, 0.2);
+}
+
+.product-card img {
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover img {
+  transform: scale(1.1);
+}
+
+.product-card .card-body {
+  padding: 1.5rem;
+}
+
+/* Category Cards with Gradient Background */
+.category-card {
+  transition: all 0.3s ease;
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.category-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+}
+
+.category-card .card-body {
+  position: relative;
+  z-index: 1;
+}
+
+/* Enhanced Buttons with Gradients */
+.btn {
+  border-radius: 25px;
+  padding: 0.6rem 1.8rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  border: none;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.3);
+  transform: translate(-50%, -50%);
+  transition: width 0.6s, height 0.6s;
+}
+
+.btn:hover::before {
+  width: 300px;
+  height: 300px;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(102, 126, 234, 0.5);
+}
+
+.btn-success {
+  background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+  box-shadow: 0 4px 15px rgba(17, 153, 142, 0.3);
+}
+
+.btn-success:hover {
+  background: linear-gradient(135deg, #38ef7d 0%, #11998e 100%);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(17, 153, 142, 0.5);
+}
+
+.btn-outline-primary {
+  border: 2px solid #667eea;
+  color: #667eea;
+  background: transparent;
+}
+
+.btn-outline-primary:hover {
+  background: #667eea;
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3);
+}
+
+/* Modern Pagination */
+.pagination {
+  gap: 10px;
+}
+
+.page-link {
+  border: none;
+  background: none;
+  color: #667eea;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.page-item.active .page-link {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+  transform: scale(1.1);
+}
+
+.page-link:hover {
+  background: linear-gradient(135deg, #f0f0f0 0%, #e0e0e0 100%);
+  transform: scale(1.15);
+  color: #667eea;
+}
+
+/* Enhanced Navigation Bar with SHINING LOGO */
+.navbar {
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+  backdrop-filter: blur(10px);
+}
+
+.navbar-brand {
+  font-weight: 800 !important;
+  font-size: 1.6rem !important;
+  transition: all 0.3s ease !important;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+  position: relative;
+  display: inline-flex !important;
+  align-items: center;
+  cursor: pointer;
+  overflow: visible !important;
+}
+
+/* Continuous Shining Sweep Effect */
+.navbar-brand::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(45deg,
+    transparent 30%,
+    rgba(255, 255, 255, 0.1) 40%,
+    rgba(255, 255, 255, 0.9) 50%,
+    rgba(255, 255, 255, 0.1) 60%,
+    transparent 70%);
+  animation: shine 3s infinite;
+  pointer-events: none;
+  z-index: 1;
+}
+
+@keyframes shine {
+  0% {
+    transform: translateX(-100%) translateY(-100%) rotate(30deg);
+  }
+
+  100% {
+    transform: translateX(100%) translateY(100%) rotate(30deg);
+  }
+}
+
+/* Glow Effect on Hover */
+.navbar-brand:hover {
+  transform: scale(1.1) !important;
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.9),
+  0 0 30px rgba(255, 255, 255, 0.7),
+  0 0 40px rgba(255, 226, 89, 0.5),
+  3px 3px 8px rgba(0, 0, 0, 0.4) !important;
+  animation: glow 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+  0% {
+    filter: brightness(1) drop-shadow(0 0 5px rgba(255, 255, 255, 0.5));
+  }
+
+  100% {
+    filter: brightness(1.4) drop-shadow(0 0 20px rgba(255, 255, 255, 0.8));
+  }
+}
+
+/* Logo Icon Floating and Spinning */
+.navbar-brand i {
+  display: inline-block;
+  transition: all 0.5s ease;
+  animation: float 3s ease-in-out infinite;
+  position: relative;
+  z-index: 2;
+  margin-right: 0.5rem;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.navbar-brand:hover i {
+  transform: rotate(360deg) scale(1.3);
+  color: #ffe259;
+  filter: drop-shadow(0 0 15px rgba(255, 226, 89, 1)) drop-shadow(0 0 25px rgba(255, 226, 89, 0.6));
+  animation: spin-glow 1s ease-in-out;
+}
+
+@keyframes spin-glow {
+  0% {
+    transform: rotate(0deg) scale(1);
+  }
+
+  50% {
+    transform: rotate(180deg) scale(1.4);
+  }
+
+  100% {
+    transform: rotate(360deg) scale(1.3);
+  }
+}
+
+/* Sparkling Stars Effect */
+.navbar-brand::after {
+  content: '✨';
+  position: absolute;
+  top: -12px;
+  right: -15px;
+  font-size: 1.3rem;
+  opacity: 0;
+  animation: sparkle 2.5s infinite;
+  z-index: 3;
+}
+
+@keyframes sparkle {
+  0%, 100% {
+    opacity: 0;
+    transform: scale(0.3) rotate(0deg);
+  }
+
+  25% {
+    opacity: 1;
+    transform: scale(1.3) rotate(90deg);
+  }
+
+  50% {
+    opacity: 0.7;
+    transform: scale(1) rotate(180deg);
+  }
+
+  75% {
+    opacity: 1;
+    transform: scale(1.2) rotate(270deg);
+  }
+}
+
+/* Additional sparkle on hover */
+.navbar-brand:hover::after {
+  animation: sparkle-fast 0.8s infinite;
+}
+
+@keyframes sparkle-fast {
+  0%, 100% {
+    opacity: 0;
+    transform: scale(0.5) rotate(0deg);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.5) rotate(180deg);
+  }
+}
+
+/* Logo Animation on Page Load */
+@keyframes logoFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.App-logo {
+  animation: App-logo-spin infinite 20s linear, logoFadeIn 1s ease-out forwards;
+}
+}
+
+.App-header {
+  background-color: #282c34;
+  padding: 20px;
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.main-content {
+  flex: 1;
+}
+
+/* Enhanced UI Styles for Cash & Carry Mart */
+
+/* Global Smooth Animations */
+* {
+  transition: all 0.3s ease;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.App {
+  text-align: center;
+}
+
+/* Enhanced Product Cards with Hover Effects */
+.product-card {
+  transition: all 0.3s ease;
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  background: white;
+}
+
+.product-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 12px 24px rgba(102, 126, 234, 0.2);
+}
+
+.product-card img {
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover img {
+  transform: scale(1.1);
+}
+
+.product-card .card-body {
+  padding: 1.5rem;
+}
+
+/* Category Cards with Gradient Background */
+.category-card {
+  transition: all 0.3s ease;
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.category-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+}
+
+.category-card .card-body {
+  position: relative;
+  z-index: 1;
+}
+
+/* Enhanced Buttons with Gradients */
+.btn {
+  border-radius: 25px;
+  padding: 0.6rem 1.8rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  border: none;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.3);
+  transform: translate(-50%, -50%);
+  transition: width 0.6s, height 0.6s;
+}
+
+.btn:hover::before {
+  width: 300px;
+  height: 300px;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(102, 126, 234, 0.5);
+}
+
+.btn-success {
+  background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+  box-shadow: 0 4px 15px rgba(17, 153, 142, 0.3);
+}
+
+.btn-success:hover {
+  background: linear-gradient(135deg, #38ef7d 0%, #11998e 100%);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(17, 153, 142, 0.5);
+}
+
+.btn-outline-primary {
+  border: 2px solid #667eea;
+  color: #667eea;
+  background: transparent;
+}
+
+.btn-outline-primary:hover {
+  background: #667eea;
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3);
+}
+
+/* Modern Pagination */
+.pagination {
+  gap: 10px;
+}
+
+.page-link {
+  border: none;
+  background: none;
+  color: #667eea;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.page-item.active .page-link {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+  transform: scale(1.1);
+}
+
+.page-link:hover {
+  background: linear-gradient(135deg, #f0f0f0 0%, #e0e0e0 100%);
+  transform: scale(1.15);
+  color: #667eea;
+}
+
+/* Enhanced Navigation Bar with SHINING LOGO */
+.navbar {
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+  backdrop-filter: blur(10px);
+}
+
+.navbar-brand {
+  font-weight: 800 !important;
+  font-size: 1.6rem !important;
+  transition: all 0.3s ease !important;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+  position: relative;
+  display: inline-flex !important;
+  align-items: center;
+  cursor: pointer;
+  overflow: visible !important;
+}
+
+/* Continuous Shining Sweep Effect */
+.navbar-brand::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(45deg,
+    transparent 30%,
+    rgba(255, 255, 255, 0.1) 40%,
+    rgba(255, 255, 255, 0.9) 50%,
+    rgba(255, 255, 255, 0.1) 60%,
+    transparent 70%);
+  animation: shine 3s infinite;
+  pointer-events: none;
+  z-index: 1;
+}
+
+@keyframes shine {
+  0% {
+    transform: translateX(-100%) translateY(-100%) rotate(30deg);
+  }
+
+  100% {
+    transform: translateX(100%) translateY(100%) rotate(30deg);
+  }
+}
+
+/* Glow Effect on Hover */
+.navbar-brand:hover {
+  transform: scale(1.1) !important;
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.9),
+  0 0 30px rgba(255, 255, 255, 0.7),
+  0 0 40px rgba(255, 226, 89, 0.5),
+  3px 3px 8px rgba(0, 0, 0, 0.4) !important;
+  animation: glow 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+  0% {
+    filter: brightness(1) drop-shadow(0 0 5px rgba(255, 255, 255, 0.5));
+  }
+
+  100% {
+    filter: brightness(1.4) drop-shadow(0 0 20px rgba(255, 255, 255, 0.8));
+  }
+}
+
+/* Logo Icon Floating and Spinning */
+.navbar-brand i {
+  display: inline-block;
+  transition: all 0.5s ease;
+  animation: float 3s ease-in-out infinite;
+  position: relative;
+  z-index: 2;
+  margin-right: 0.5rem;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.navbar-brand:hover i {
+  transform: rotate(360deg) scale(1.3);
+  color: #ffe259;
+  filter: drop-shadow(0 0 15px rgba(255, 226, 89, 1)) drop-shadow(0 0 25px rgba(255, 226, 89, 0.6));
+  animation: spin-glow 1s ease-in-out;
+}
+
+@keyframes spin-glow {
+  0% {
+    transform: rotate(0deg) scale(1);
+  }
+
+  50% {
+    transform: rotate(180deg) scale(1.4);
+  }
+
+  100% {
+    transform: rotate(360deg) scale(1.3);
+  }
+}
+
+/* Sparkling Stars Effect */
+.navbar-brand::after {
+  content: '✨';
+  position: absolute;
+  top: -12px;
+  right: -15px;
+  font-size: 1.3rem;
+  opacity: 0;
+  animation: sparkle 2.5s infinite;
+  z-index: 3;
+}
+
+@keyframes sparkle {
+  0%, 100% {
+    opacity: 0;
+    transform: scale(0.3) rotate(0deg);
+  }
+
+  25% {
+    opacity: 1;
+    transform: scale(1.3) rotate(90deg);
+  }
+
+  50% {
+    opacity: 0.7;
+    transform: scale(1) rotate(180deg);
+  }
+
+  75% {
+    opacity: 1;
+    transform: scale(1.2) rotate(270deg);
+  }
+}
+
+/* Additional sparkle on hover */
+.navbar-brand:hover::after {
+  animation: sparkle-fast 0.8s infinite;
+}
+
+@keyframes sparkle-fast {
+  0%, 100% {
+    opacity: 0;
+    transform: scale(0.5) rotate(0deg);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.5) rotate(180deg);
+  }
+}
+
+/* Logo Animation on Page Load */
+@keyframes logoFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.App-logo {
+  animation: App-logo-spin infinite 20s linear, logoFadeIn 1s ease-out forwards;
+}
+}
+
+.App-header {
+  background-color: #282c34;
+  padding: 20px;
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.main-content {
+  flex: 1;
+}
+
+/* Enhanced UI Styles for Cash & Carry Mart */
+
+/* Global Smooth Animations */
+* {
+  transition: all 0.3s ease;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.App {
+  text-align: center;
+}
+
+/* Enhanced Product Cards with Hover Effects */
+.product-card {
+  transition: all 0.3s ease;
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  background: white;
+}
+
+.product-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 12px 24px rgba(102, 126, 234, 0.2);
+}
+
+.product-card img {
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover img {
+  transform: scale(1.1);
+}
+
+.product-card .card-body {
+  padding: 1.5rem;
+}
+
+/* Category Cards with Gradient Background */
+.category-card {
+  transition: all 0.3s ease;
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.category-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+}
+
+.category-card .card-body {
+  position: relative;
+  z-index: 1;
+}
+
+/* Enhanced Buttons with Gradients */
+.btn {
+  border-radius: 25px;
+  padding: 0.6rem 1.8rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  border: none;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.3);
+  transform: translate(-50%, -50%);
+  transition: width 0.6s, height 0.6s;
+}
+
+.btn:hover::before {
+  width: 300px;
+  height: 300px;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(102, 126, 234, 0.5);
+}
+
+.btn-success {
+  background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+  box-shadow: 0 4px 15px rgba(17, 153, 142, 0.3);
+}
+
+.btn-success:hover {
+  background: linear-gradient(135deg, #38ef7d 0%, #11998e 100%);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(17, 153, 142, 0.5);
+}
+
+.btn-outline-primary {
+  border: 2px solid #667eea;
+  color: #667eea;
+  background: transparent;
+}
+
+.btn-outline-primary:hover {
+  background: #667eea;
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3);
+}
+
+/* Modern Pagination */
+.pagination {
+  gap: 10px;
+}
+
+.page-link {

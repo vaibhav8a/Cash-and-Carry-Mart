@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Clear Local Storage - Cash & Carry Mart</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 600px;
+            margin: 50px auto;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .container {
+            background: #f8f9fa;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        button {
+            background: #dc3545;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            margin: 10px;
+        }
+
+        button:hover {
+            background: #c82333;
+        }
+
+        .success {
+            color: #28a745;
+            margin: 20px 0;
+        }
+
+        .info {
+            background: #e3f2fd;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>🧹 Clear Local Storage</h1>
+        <h2>Cash & Carry Mart</h2>
+
+        <div class="info">
+            <p><strong>Use this tool if you're experiencing:</strong></p>
+            <ul style="text-align: left;">
+                <li>JWT malformed errors</li>
+                <li>Authentication issues</li>
+                <li>Invalid token errors</li>
+                <li>Login problems</li>
+            </ul>
+        </div>
+
+        <button onclick="clearStorage()">
+            🗑️ Clear All Local Storage
+        </button>
+
+        <button onclick="window.location.href='http://localhost:3000'">
+            🏠 Go to Homepage
+        </button>
+
+        <div id="message"></div>
+
+        <div class="info" style="margin-top: 30px;">
+            <h3>📝 What this does:</h3>
+            <ul style="text-align: left;">
+                <li>Removes all authentication tokens</li>
+                <li>Clears user session data</li>
+                <li>Resets application state</li>
+                <li>Fixes JWT malformed errors</li>
+            </ul>
+        </div>
+    </div>
+
+    <script>
+        function clearStorage() {
+            try {
+                // Clear all localStorage
+                localStorage.clear();
+
+                // Clear sessionStorage
+                sessionStorage.clear();
+
+                // Clear specific items
+                ['token', 'user', 'cart', 'auth', 'currentUser'].forEach(key => {
+                    localStorage.removeItem(key);
+                    sessionStorage.removeItem(key);
+                });
+
+                document.getElementById('message').innerHTML =
+                    '<div class="success">✅ Local storage cleared successfully!<br>You can now login again.</div>';
+
+                // Redirect after 2 seconds
+                setTimeout(() => {
+                    window.location.href = 'http://localhost:3000/login';
+                }, 2000);
+
+            } catch (error) {
+                document.getElementById('message').innerHTML =
+                    '<div style="color: red;">❌ Error: ' + error.message + '</div>';
+            }
+        }
+
+        // Show current storage info
+        window.onload = function () {
+            const token = localStorage.getItem('token');
+            const user = localStorage.getItem('user');
+
+            if (token || user) {
+                document.getElementById('message').innerHTML =
+                    '<div style="color: orange;">⚠️ Found stored data that may be causing issues.</div>';
+            } else {
+                document.getElementById('message').innerHTML =
+                    '<div style="color: green;">✅ No problematic data found in storage.</div>';
+            }
+        };
+    </script>
+</body>
+
+</html>

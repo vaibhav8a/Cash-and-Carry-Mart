@@ -1,0 +1,221 @@
+/* Enhanced Interactive Navbar Styles */
+
+/* Navbar Brand - Shining Logo */
+.navbar-brand {
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease !important;
+}
+
+.navbar-brand::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+    animation: navShine 3s infinite;
+}
+
+@keyframes navShine {
+    0% {
+        left: -100%;
+    }
+
+    100% {
+        left: 100%;
+    }
+}
+
+.navbar-brand:hover {
+    transform: scale(1.1) !important;
+    text-shadow: 0 0 20px rgba(255, 255, 255, 0.8) !important;
+}
+
+/* Nav Links - Interactive Buttons */
+.nav-link {
+    position: relative;
+    padding: 0.8rem 1.2rem !important;
+    margin: 0 0.3rem !important;
+    border-radius: 12px !important;
+    font-weight: 600 !important;
+    transition: all 0.3s ease !important;
+    overflow: hidden;
+}
+
+/* Animated underline effect */
+.nav-link::before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 0;
+    height: 3px;
+    background: white;
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+    border-radius: 3px;
+}
+
+.nav-link:hover::before {
+    width: 60%;
+}
+
+/* Background glow on hover */
+.nav-link::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    transition: width 0.4s ease, height 0.4s ease;
+}
+
+.nav-link:hover::after {
+    width: 200px;
+    height: 200px;
+}
+
+.nav-link:hover {
+    background: rgba(255, 255, 255, 0.15) !important;
+    transform: translateY(-3px) scale(1.05) !important;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2) !important;
+}
+
+.nav-link:active {
+    transform: translateY(0) scale(0.98) !important;
+}
+
+/* Nav Link Icons - Bounce on hover */
+.nav-link i {
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.nav-link:hover i {
+    animation: bounce 0.6s ease;
+}
+
+@keyframes bounce {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    25% {
+        transform: translateY(-5px);
+    }
+
+    50% {
+        transform: translateY(0);
+    }
+
+    75% {
+        transform: translateY(-3px);
+    }
+}
+
+/* Cart Badge - Pulse Animation */
+.nav-link .badge {
+    animation: pulse 2s infinite;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.6) !important;
+    font-weight: 800 !important;
+    padding: 0.4em 0.6em !important;
+}
+
+@keyframes pulse {
+
+    0%,
+    100% {
+        transform: scale(1);
+        box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+    }
+
+    50% {
+        transform: scale(1.15);
+        box-shadow: 0 0 20px rgba(255, 255, 255, 0.8);
+    }
+}
+
+/* Dropdown Menu - Smooth Animation */
+.dropdown-menu {
+    border: none !important;
+    border-radius: 15px !important;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2) !important;
+    overflow: hidden !important;
+    animation: dropdownSlide 0.3s ease !important;
+    background: white !important;
+}
+
+@keyframes dropdownSlide {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.dropdown-item {
+    padding: 0.8rem 1.5rem !important;
+    transition: all 0.2s ease !important;
+    font-weight: 500 !important;
+    border-radius: 10px !important;
+    margin: 5px !important;
+}
+
+.dropdown-item:hover {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    color: white !important;
+    transform: translateX(10px) !important;
+    padding-left: 2rem !important;
+}
+
+.dropdown-item i {
+    transition: all 0.3s ease;
+}
+
+.dropdown-item:hover i {
+    transform: scale(1.2) rotate(360deg);
+}
+
+/* Active Nav Link State */
+.nav-link.active {
+    background: rgba(255, 255, 255, 0.25) !important;
+    box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Navbar Toggle Button Animation */
+.navbar-toggler {
+    border: 2px solid white !important;
+    transition: all 0.3s ease !important;
+}
+
+.navbar-toggler:hover {
+    transform: rotate(90deg) scale(1.1) !important;
+    box-shadow: 0 5px 15px rgba(255, 255, 255, 0.3) !important;
+}
+
+.navbar-toggler:focus {
+    box-shadow: 0 0 0 0.25rem rgba(255, 255, 255, 0.5) !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 991px) {
+    .nav-link {
+        margin: 0.2rem 0 !important;
+    }
+
+    .nav-link:hover {
+        transform: translateX(10px) !important;
+    }
+}

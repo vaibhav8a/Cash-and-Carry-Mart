@@ -1,0 +1,21 @@
+/* Add to your App.css or global CSS */
+
+/* Fallback for missing product images - prevents 404 spam */
+img[src*="/images/products/"] {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    font-weight: bold;
+    object-fit: cover;
+}
+
+img[src*="/images/products/"]::before {
+    content: '📦';
+    display: block;
+}
+
+/* Suppress 404 errors in console for known missing images */
+/* This is handled by onError in components now */
